@@ -1,0 +1,14 @@
+the first step : 
+Our system can now:
+1. Represent a continuous 2D environment.
+2. Expand obstacles to account for the robot's physical radius.
+3. Calculate tangent points analytically.
+4. Calculate common tangents between circles.
+5. Construct clockwise and counterclockwise arcs.
+6. Calculate distances between geometric objects.
+7. Detect collisions between segments, arcs, and circular obstacles
+This means we have built the fundamental geometry and safety components of our path planner.
+
+Next milestone: Environment and path validation
+
+

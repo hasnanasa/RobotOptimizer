@@ -1,0 +1,23 @@
+# Julia
+*.ji
+*.so
+*.dll
+*.dylib
+
+# Julia environments and local files
+.local/
+scratchspaces/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log

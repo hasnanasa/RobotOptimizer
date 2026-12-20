@@ -1,0 +1,16 @@
+name = "RobotOptimizer"
+uuid = "b7a2c9e1-4d63-4f80-9a21-6c5e8d3f7b42"
+version = "0.1.0"
+
+
+[deps]
+DataStructures = "864edb3b-99cc-5e75-8d2d-829cb0a9cfe8"
+Graphs = "86223c79-3864-5bf0-83f7-82e725a168b6"
+Plots = "91a5bcdd-55d7-5caf-9e0b-520d859cae80"
+
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
